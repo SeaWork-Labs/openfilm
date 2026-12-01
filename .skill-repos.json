@@ -1,0 +1,4 @@
+{
+  "releaseVersion": "1.0.0",
+  "description": "用 OpenFilm 把影片做成网页来生成视频。用 film.html 组织轨道与剪辑、每个镜头写一个带 window.film.frame 的页面，检查画面一致性后导出 mp4。适用于做视频、动态图形、动画、发布片、讲解片、MV，或剪辑、检查、导出影片。"
+}
